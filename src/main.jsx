@@ -1,3 +1,4 @@
+
 import React from 'react';
 import { createRoot } from 'react-dom/client';
 import './style.css';
@@ -35,15 +36,18 @@ function App() {
           <span className="tag">CONHECIMENTO E SANTIDADE</span>
           <h2>DOUTORES DA FÉ</h2>
           <p>Conheça os grandes santos e pensadores da Igreja Católica.</p>
+
           <div className="cards">
             <article className="card">
               <h3>Santo Agostinho</h3>
               <p>Fé, filosofia e a busca pela verdade.</p>
             </article>
+
             <article className="card">
               <h3>São Tomás de Aquino</h3>
               <p>Razão, conhecimento e teologia.</p>
             </article>
+
             <article className="card">
               <h3>Santa Teresa de Ávila</h3>
               <p>O caminho da oração e da espiritualidade.</p>
@@ -79,7 +83,9 @@ function App() {
 
       <footer>
         <h3>AVENGERS CATÓLICOS</h3>
-        <p>Heróis da fé. Uma geração que não tem vergonha de acreditar.</p>
+        <p>
+          Heróis da fé. Uma geração que não tem vergonha de acreditar.
+        </p>
         <p>© 2026 Avengers Católicos — Doutores da Fé</p>
       </footer>
     </div>
